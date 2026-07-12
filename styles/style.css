@@ -1,0 +1,73 @@
+/* ==========================
+   GLOBAL APP STYLING
+========================== */
+
+.main {
+    background: #F5F7FA;
+}
+
+/* Hide Streamlit branding */
+#MainMenu {
+    visibility: hidden;
+}
+
+footer {
+    visibility: hidden;
+}
+
+header {
+    visibility: hidden;
+}
+
+/* Main container */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1200px;
+}
+
+/* Main Title */
+h1 {
+    color: #1F2937;
+    font-weight: 800;
+}
+
+/* Section headings */
+h2, h3 {
+    color: #374151;
+}
+
+/* Buttons */
+.stButton > button {
+    width: 100%;
+    border-radius: 12px;
+    background: linear-gradient(90deg,#2563EB,#4F46E5);
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(90deg,#1D4ED8,#4338CA);
+    color: white;
+}
+
+/* Inputs */
+.stTextInput input {
+    border-radius: 10px;
+}
+
+.stSelectbox div {
+    border-radius: 10px;
+}
+
+/* Cards */
+.metric-card {
+    background: white;
+    padding: 18px;
+    border-radius: 16px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.08);
+    margin-bottom: 15px;
+}
